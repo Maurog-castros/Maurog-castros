@@ -11,12 +11,10 @@ Soy Mauro Castro. Más de 15 años en TI, con plataformas CI/CD para seguros y s
 
 ## Proyectos con código a la vista
 
-| Proyecto | Qué resuelve | Hecho con |
-| --- | --- | --- |
-| [Kanban para personas y agentes](https://github.com/Maurog-castros/kanban.maurocastro.cl) | Tablero con historial automático de cambios y adjuntos privados. Lo uso para seguir mis proyectos | Next.js, TypeScript, MySQL |
-| [Cinco decisiones de infraestructura](https://github.com/Maurog-castros/IaC) | Demos en AWS, Azure, GCP y Kubernetes, con pruebas sin credenciales y runbook | Terraform, Python |
-| [Datos del SII dentro de Odoo](https://github.com/Maurog-castros/Odoo-feat-SII-GetData) | Consulta un RUT, muestra las diferencias y la persona decide qué aplicar | Python, Odoo, MariaDB |
-| [De documentación técnica a video](https://github.com/Maurog-castros/AI-Content-Factory) | Convierte Markdown en guion y storyboard, con revisión humana. Es un experimento local | Python, Node.js |
+- **[Kanban para personas y agentes](https://github.com/Maurog-castros/kanban.maurocastro.cl)**: tablero con historial automático de cambios y adjuntos privados. Lo uso para seguir mis proyectos.<br><sub>Next.js, TypeScript, MySQL</sub>
+- **[Cinco decisiones de infraestructura](https://github.com/Maurog-castros/IaC)**: demos en AWS, Azure, GCP y Kubernetes, con pruebas sin credenciales y runbook.<br><sub>Terraform, Python</sub>
+- **[Datos del SII dentro de Odoo](https://github.com/Maurog-castros/Odoo-feat-SII-GetData)**: consulta un RUT, muestra las diferencias y la persona decide qué aplicar.<br><sub>Python, Odoo, MariaDB</sub>
+- **[De documentación técnica a video](https://github.com/Maurog-castros/AI-Content-Factory)**: convierte Markdown en guion y storyboard, con revisión humana. Es un experimento local.<br><sub>Python, Node.js</sub>
 
 ## Del blog
 
